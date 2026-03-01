@@ -1,0 +1,37 @@
+:root {
+  color-scheme: dark;
+  text-rendering: geometricPrecision;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* links */
+a { color: inherit; }
+a:hover { opacity: 0.92; }
+
+/* buttons */
+button:disabled { cursor: not-allowed; }
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* focus ring (looks good on the orange button) */
+:focus-visible {
+  outline: 3px solid rgba(255, 154, 43, 0.55);
+  outline-offset: 3px;
+  border-radius: 10px;
+}
